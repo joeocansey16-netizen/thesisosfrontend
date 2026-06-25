@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf8f4;
+  --ink: #15140f;
+  --ink-muted: #5a574c;
+  --ink-faint: #9a9686;
+  --hairline: #e3ddd0;
+  --verified: #1d5c4a;
+  --verified-bg: #e7f0ec;
+  --unverified: #a6752c;
+  --unverified-bg: #f5ead8;
+  --accent: #1d5c4a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-faint: var(--ink-faint);
+  --color-hairline: var(--hairline);
+  --color-verified: var(--verified);
+  --color-verified-bg: var(--verified-bg);
+  --color-unverified: var(--unverified);
+  --color-unverified-bg: var(--unverified-bg);
+  --color-accent: var(--accent);
+  --font-serif: var(--font-source-serif);
+  --font-sans: var(--font-inter);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15140f;
+    --ink: #f0eee6;
+    --ink-muted: #a6a294;
+    --ink-faint: #6b6858;
+    --hairline: #2c2a22;
+    --verified: #5dcaa5;
+    --verified-bg: #1a2e27;
+    --unverified: #efb976;
+    --unverified-bg: #332a18;
+    --accent: #5dcaa5;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.font-serif-text {
+  font-family: var(--font-serif);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    animation: reveal 0.18s ease-out;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
